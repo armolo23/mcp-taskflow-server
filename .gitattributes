@@ -1,0 +1,2 @@
+* text=auto
+scripts/dev.sh text eol=lf
