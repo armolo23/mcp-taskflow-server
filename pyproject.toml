@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-hierarchical-pattern"
+version = "0.1.0"
+description = "Reference MCP server implementing stateful, hierarchical tool exposure."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Taskflow MCP Maintainers" }]
+license = { text = "MIT" }
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "pydantic>=2.6",
+]
+
+[project.scripts]
+taskflow-mcp = "src.server:main"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"

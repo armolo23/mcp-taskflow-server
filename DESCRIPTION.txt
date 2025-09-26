@@ -1,0 +1,1 @@
+Reference MCP server implementing stateful, hierarchical tool exposure. Demonstrates how to build context-aware tool servers that guide agents through workflows instead of overwhelming them with options.

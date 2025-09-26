@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Editors
+*.swp
+.idea/
+.vscode/
